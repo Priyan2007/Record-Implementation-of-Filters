@@ -90,7 +90,8 @@ plt.title("Average Filter Image")
 plt.axis("off")
 plt.show()
 ```
-<img width="821" height="257" alt="image" src="https://github.com/user-attachments/assets/4a2a5b54-964f-4bf4-9a74-f7d19f7d5a65" />
+<img width="801" height="222" alt="image" src="https://github.com/user-attachments/assets/f40f49a3-df18-4532-8875-46e89e135cc5" />
+
 
 
 ## ii) Using Weighted Averaging Filter
@@ -102,7 +103,8 @@ plt.title("Weighted Average Filter Image")
 plt.axis("off")
 plt.show()
 ```
-<img width="600" height="195" alt="image" src="https://github.com/user-attachments/assets/9ed0970b-cb1d-47f0-8ac7-54b1c08fb3f8" />
+<img width="581" height="167" alt="image" src="https://github.com/user-attachments/assets/68e6a063-13f5-4d27-b39f-4d18480438e1" />
+
 
 
 ## iii) Using Gaussian Filter
@@ -113,7 +115,8 @@ plt.title("Gaussian Blur")
 plt.axis("off")
 plt.show()
 ```
-<img width="606" height="195" alt="image" src="https://github.com/user-attachments/assets/f3863bfc-cdbf-44be-8efe-be8bfeb63281" />
+<img width="547" height="172" alt="image" src="https://github.com/user-attachments/assets/831fe796-b772-415d-9e8b-91ad05a017e3" />
+
 
 
 ## iv)Using Median Filter
@@ -123,7 +126,8 @@ plt.title("Median Blur")
 plt.axis("off")
 plt.show()
 ```
-<img width="810" height="247" alt="image" src="https://github.com/user-attachments/assets/aa74e5af-3fc3-4a3a-80a6-53f4f09d15ae" />
+<img width="777" height="217" alt="image" src="https://github.com/user-attachments/assets/cd79fa4e-4e59-45d7-a924-fd9f1fc3aa89" />
+
 
 
 ## 2. Sharpening Filters
@@ -136,7 +140,8 @@ plt.title("Laplacian Kernel")
 plt.axis("off")
 plt.show()
 ```
-<img width="565" height="195" alt="image" src="https://github.com/user-attachments/assets/472eecc0-4515-44ad-bbe7-79ea0ea2a8ca" />
+<img width="567" height="175" alt="image" src="https://github.com/user-attachments/assets/76f86a1a-a62b-41b3-9a1a-1bb367deb929" />
+
 
 
 ## ii) Using Laplacian Operator
@@ -148,7 +153,7 @@ plt.axis("off")
 plt.show()
 ```
 
-<img width="1237" height="243" alt="image" src="https://github.com/user-attachments/assets/cc0a57bc-c7a6-40a1-9b70-46fc5a39a013" />
+<img width="532" height="157" alt="image" src="https://github.com/user-attachments/assets/525bad89-ef18-468b-bb6c-c2f99a04156c" />
 
 
 
